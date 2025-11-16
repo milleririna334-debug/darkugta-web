@@ -1,0 +1,7 @@
+body{background:#111;color:#fff;font-family:Arial;margin:0} 
+.login-box,.chat-container,.container{width:400px;margin:50px auto;background:#1b1b1b;padding:20px;border-radius:12px;box-shadow:0 0 10px #000} 
+input,button{width:100%;padding:10px;margin:5px 0;border:none;border-radius:8px} 
+button{background:#4c4cff;color:#fff;cursor:pointer} 
+.messages{height:300px;overflow-y:scroll;background:#0e0e0e;padding:10px;border-radius:8px;margin-bottom:10px} 
+.msg{padding:5px 0;border-bottom:1px solid #222} 
+.error{background:#3b1b1b;color:#ffb3b3;padding:8px;border-radius:8px;margin-bottom:8px}

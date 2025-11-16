@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>darkugta — Панель</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database.js"></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="container">
+<h2>Панель: <span id="username"></span></h2>
+<p>Stars: <span id="stars">0</span></p>
+<p>Premium: <span id="premium">Нет</span></p>
+<p>Аноним: <span id="anon">Нет</span></p>
+<p>NFT: <span id="nfts"></span></p>
+
+<button onclick="buyPremium()">Купить Premium</button>
+<button onclick="buyStars()">Купить 100 Stars</button>
+<input id="nftInput" placeholder="NFT имя">
+<button onclick="buyNFT()">Купить NFT имя</button>
+<button onclick="buyAnon()">Купить анонимный номер</button>
+<button onclick="backToChat()">Назад в чат</button>
+</div>
+</body>
+</html>
